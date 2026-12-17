@@ -1,0 +1,15 @@
+admin
+administrator
+root
+user
+usuario
+test
+teste
+guest
+msfadmin
+postgres
+mysql
+ftp
+backup
+suporte
+ti
